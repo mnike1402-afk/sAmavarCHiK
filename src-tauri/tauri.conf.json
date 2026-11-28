@@ -1,0 +1,49 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "sAmavarCHiK",
+  "mainBinaryName": "sAmavarCHiK",
+  "version": "0.1.0",
+  "identifier": "io.samavarchik.tweaker",
+  "build": {
+    "frontendDist": "../frontend/dist",
+    "devUrl": "http://localhost:1420"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "create": false,
+        "title": "sAmavarCHiK — Твикер Windows 10/11",
+        "maximized": true,
+        "minWidth": 960,
+        "minHeight": 640,
+        "decorations": false,
+        "visible": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["nsis"],
+    "icon": ["../assets/app.ico"],
+    "publisher": "sAmavarCHiK",
+    "shortDescription": "Lightweight & Safe Windows 10/11 Tweaker",
+    "windows": {
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      },
+      "nsis": {
+        "installMode": "perMachine",
+        "languages": ["Russian", "English"],
+        "displayLanguageSelector": true,
+        "installerIcon": "../assets/app.ico",
+        "uninstallerIcon": "../assets/app.ico",
+        "startMenuFolder": "sAmavarCHiK"
+      }
+    }
+  }
+}

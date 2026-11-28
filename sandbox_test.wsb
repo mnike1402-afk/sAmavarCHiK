@@ -1,0 +1,13 @@
+<Configuration>
+  <MappedFolders>
+    <MappedFolder>
+      <!-- Replace <PATH_TO_PROJECT> with your cloned repository path (or see README.md for 1-line launcher) -->
+      <HostFolder>&lt;PATH_TO_PROJECT&gt;\dist</HostFolder>
+      <SandboxFolder>C:\Users\WDAGUtilityAccount\Desktop\sAmavarCHiK</SandboxFolder>
+      <ReadOnly>true</ReadOnly>
+    </MappedFolder>
+  </MappedFolders>
+  <Networking>Enable</Networking>
+  <!-- Mounts dist/ (sAmavarCHiK_Setup.exe, sAmavarCHiK_Portable/, sAmavarCHiK_Portable.zip) ReadOnly on Desktop -->
+  <vGPU>Default</vGPU>
+</Configuration>

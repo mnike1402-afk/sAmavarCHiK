@@ -1,0 +1,33 @@
+[package]
+name = "samavarchik-tauri"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "sAmavarCHiK — Tauri v2 Desktop Tweaker for Windows 10/11"
+build = "build.rs"
+
+[lib]
+name = "samavarchik_tauri_lib"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sAmavarCHiK"
+path = "src/main.rs"
+test = false
+
+[dependencies]
+samavarchik = { path = ".." }
+anyhow = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tauri = { version = "2", features = [] }
+windows = { version = "0.58", features = [
+    "Win32_Foundation",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[features]
+custom-protocol = ["tauri/custom-protocol"]

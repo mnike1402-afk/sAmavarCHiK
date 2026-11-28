@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #F3F5F8;
+  --bg-sidebar: #EBEEF4;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #F8FAFC;
+  --bg-subtle: #E2E6EE;
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --text-primary: #0F172A;
+  --text-muted: #475569;
+  --accent-soft: rgba(245, 158, 11, 0.12);
+  --accent-ink: #B45309;
+  --safe-text: #047857;
+  --safe-soft: rgba(16, 185, 129, 0.12);
+  --danger-text: #B91C1C;
+  --danger-soft: rgba(239, 68, 68, 0.11);
+  color-scheme: light;
+}
+
+html.dark {
+  --bg-canvas: #0F1115;
+  --bg-sidebar: #14171D;
+  --bg-card: #191D26;
+  --bg-card-hover: #1F2430;
+  --bg-subtle: #202531;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --text-primary: #F3F5F9;
+  --text-muted: #9CA3B4;
+  --accent-soft: rgba(245, 158, 11, 0.14);
+  --accent-ink: #FBBF24;
+  --safe-text: #34D399;
+  --safe-soft: rgba(16, 185, 129, 0.14);
+  --danger-text: #F87171;
+  --danger-soft: rgba(239, 68, 68, 0.14);
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: 'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  }
+
+  * {
+    border-color: var(--border-subtle);
+  }
+}
+
+/* Native-feeling subtle Windows 11 scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(128, 138, 158, 0.28);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(128, 138, 158, 0.45);
+}

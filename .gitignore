@@ -1,0 +1,26 @@
+# Build & distribution artifacts
+target/
+/dist/
+sandbox_local.wsb
+*.exe
+*.dll
+*.zip
+*.pdb
+
+# Frontend dependencies, builds & Playwright reports
+node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Generated Tauri / IDE / temp / log files
+/src-tauri/gen/
+*.log
+*.tmp
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
